@@ -1,0 +1,1 @@
+{"name":"cafe-api","version":"1.0.0","scripts":{"start":"node server.js","make-admin":"node --env-file=.env make-admin.js","dev":"node --env-file=.env server.js"},"engines":{"node":">=20"},"dependencies":{"bcryptjs":"^2.4.3","cors":"^2.8.5","express":"^4.21.0","google-auth-library":"^9.15.0","jsonwebtoken":"^9.0.2","pg":"^8.13.0"}}
